@@ -8,5 +8,4 @@
 - [x] Append "Improv Battle host" persona to agent system prompt
 - [x] Add improv_state dict to agent and read participant metadata to set player_name
 
-## Summary
-All changes implemented successfully. The app now collects a username on the join screen, generates a custom LiveKit token with the name in metadata, connects to the "improv-battle" room, and the agent reads the metadata to personalize the improv game experience.
+ 
